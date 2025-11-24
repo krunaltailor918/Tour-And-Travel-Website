@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Responsive Tour And Travel Agency Website Design Tutorial</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+    <!-- font awesome cdn link -->
+    <link rel="Stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- custom css file link -->
+     <link rel="Stylesheet" href="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\StyeSheet\Style.css">
+
+</head>
+<body>
+    
+<!-- header section starts -->
+
+<header>
+
+    <div id="menu-bar" class="fas fa-bars"></div>
+
+    <a href="#" class="logo"><span>T</span>ravel</a>
+
+    <nav class="navbar">
+            <a href="#home"><b>Home</b></a>
+            <a href="#book"><b>Book</b></a>
+            <a href="#packages"><b>Packages</b></a>
+            <a href="#services"><b>Services</b></a>
+            <a href="#gallery"><b>Gallery</b></a>
+            <a href="#review"><b>Review</b></a>
+            <a href="#contact"><b>Contact</b></a>
+    </nav>
+
+    <div class="icons">
+        <i class="fas fa-search" id="search-btn"></i>
+        <i class="fas fa-user" id="login-btn"></i>
+    </div>
+
+    <form action="" class="search-bar-container">
+        <input type="search" id="search-bar" placeholder="search here...">
+        <label for="search-bar" class="fas fa-search"></label>
+    </form>
+
+</header>
+
+<!-- header section ends -->
+
+<!-- login form container -->
+
+<div class="login-form-container">
+
+    <i class="fas fa-times" id="form-close"></i>
+
+    <form action="">
+        <h3>login</h3>
+        <input type="email" class="box" placeholder="enter your email">
+        <input type="password" class="box" placeholder="enter your password">
+        <input type="submit" value="login now" class="btn">
+        <input type="checkbox" id="remember">
+        <label for="remember">remember me</label>
+        <p>forget password? <a href="#">click here</a></p>
+        <p>don't have and account? <a href="#">register now</a></p>
+    </form>
+
+</div>
+
+<!-- home section starts -->
+
+<section class="home" id="home">
+
+    <div class="content">
+        <h3>Adventure is worthwhile</h3>
+        <p>Dicover new places with us, adventure awaits</p>
+        <a href="#" class="btn">Discover More</a>
+    </div>
+
+    <div class="controls">
+        <span class="vid-btn active" data-src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Video\video1.mp4"></span>
+        <span class="vid-btn" data-src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Video\video2.mp4"></span>
+        <span class="vid-btn" data-src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Video\video3.mp4"></span>
+        <span class="vid-btn" data-src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Video\video4.mp4"></span>
+        <span class="vid-btn" data-src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Video\video5.mp4"></span>
+    </div>
+
+    <div class="video-container">
+        <video src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Video\video1.mp4" id="video-slider" loop autoplay muted></video>
+    </div>
+
+</section>
+
+<!-- home section ends -->
+
+<!-- book section starts -->
+
+<section class="book" id="book">
+
+    <h1 class="heading">
+        <span>b</span>
+        <span>o</span>
+        <span>o</span>
+        <span>k</span>
+        <span class="space"></span>
+        <span>n</span>
+        <span>o</span>
+        <span>w</span>
+    </h1>
+
+    <div class="row">
+
+        <div class="image">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image1.jpg" alt="">
+        </div>
+
+        <form action="">
+            <div class="inputBox">
+                <h3>where to</h3>
+                <input type="text" placeholder="place name">
+            </div>
+            <div class="inputBox">
+                <h3>how many</h3>
+                <input type="number" placeholder="number of guests">
+            </div>
+            <div class="inputBox">
+                <h3>arrivals</h3>
+                <input type="date">
+            </div>
+            <div class="inputBox">
+                <h3>leaving</h3>
+                <input type="date">
+            </div>
+            <input type="submit" class="btn" value="book now">
+        </form>
+
+    </div>
+
+</section>
+
+<!-- book section ends -->
+
+<!-- packages section starts -->
+
+<section class="packages" id="packages">
+
+    <h1 class="heading">
+        <span>p</span>
+        <span>a</span>
+        <span>c</span>
+        <span>k</span>
+        <span>a</span>
+        <span>g</span>
+        <span>e</span>
+        <span>s</span>
+    </h1>
+
+    <div class="box-container">
+
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image2.jpg" alt="">
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> mumbai </h3>
+                <p>Mumbai (formerly called Bombay) is a densely populated city on India’s west coast. A financial center, it's India's largest city. On the Mumbai Harbour waterfront stands the iconic Gateway of India stone arch, built by the British Raj in 1924.</p>
+                <br>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="price"> $90.00 <span>$120.00</span> </div>
+                <a href="#" class="btn">book now</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image3.jpg" alt="">
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> hawaii </h3>
+                <p>Hawaii is an island state in the Western United States, about 2,000 miles from the U.S. mainland in the Pacific Ocean.</p>
+                <br>
+				<br>
+				<br>
+				<br>
+				<br>
+				<br>
+				<br>
+				<br>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="price"> $130.00 <span>$150.00</span> </div>
+                <a href="#" class="btn">book now</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image4.jpg" alt="">
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> sydney </h3>
+                <p>Sydney, capital of New South Wales and one of Australia's largest cities, is best known for its harbourfront Sydney Opera House, with a distinctive sail-like design.</p>
+                <br>
+				<br>
+				<br>
+				<br>
+				<br>
+				<br>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="price"> $100.00 <span>$130.00</span> </div>
+                <a href="#" class="btn">book now</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image5.jpg" alt="">
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> paris </h3>
+                <p>Paris, France's capital, is a major European city and a global center for art, fashion, gastronomy and culture. Its 19th-century cityscape is crisscrossed by wide boulevards and the River Seine. Beyond such landmarks as the Eiffel Tower and the 12th-century.</p>
+                <br>
+                <br>
+                <br>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="price"> $150.00 <span>$180.00</span> </div>
+                <a href="#" class="btn">book now</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image6.jpg" alt="">
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> tokyo </h3>
+                <p>Tokyo, Japan’s busy capital, mixes the ultramodern and the traditional, from neon-lit skyscrapers to historic temples. The opulent Meiji Shinto Shrine is known for its towering gate and surrounding woods. The Imperial Palace sits amid large public gardens.</p>
+                <br>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="price"> $140.00 <span>$160.00</span> </div>
+                <a href="#" class="btn">book now</a>
+            </div>
+        </div>
+
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image7.jpg" alt="">
+            <div class="content">
+                <h3> <i class="fas fa-map-marker-alt"></i> egypt </h3>
+                <p>Egypt, a country linking northeast Africa with the Middle East, dates to the time of the pharaohs. Millennia-old monuments sit along the fertile Nile River Valley, including Giza's colossal Pyramids.</p>
+                <br>
+				<br>
+				<br>
+				<br>
+                <br>
+                <br>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <div class="price"> $130.00 <span>$140.00</span> </div>
+                <a href="#" class="btn">book now</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- packages section ends -->
+
+<!-- services section starts -->
+
+<section class="services" id="services">
+
+    <h1 class="heading">
+        <span>s</span>
+        <span>e</span>
+        <span>r</span>
+        <span>v</span>
+        <span>i</span>
+        <span>c</span>
+        <span>e</span>
+        <span>s</span>
+    </h1>
+
+    <div class="box-container">
+
+        <div class="box">
+            <i class="fas fa-hotel"></i>
+            <h3>affordable hotels</h3>
+            <p>Book at The Hub, Hotel & Livingroom, Kista. No Reservation Costs. Great Rates. Choose From a Wide Range of Properties Which Booking.com Offers. Search Now! Best Price Guarantee. Read Real Guest Reviews.</p>
+        </div>
+        <div class="box">
+            <i class="fas fa-utensils"></i>
+            <h3>food and drinks</h3>
+            <p>Snacks · Nuts · Trail mix · Dried fruit · Jerky · Energy bars · Rice cakes · Pretzels · Crackers; Popcorn; Cheese and crackers; Fruits; Yogurt; Chips ...</p>
+        </div>
+        <div class="box">
+            <i class="fas fa-bullhorn"></i>
+            <h3>safty guide</h3>
+            <p>WEAR THE RIGHT CLOTHES - work clothes should fit properly. Anything that can catch in machinery or trip you up is hazardous. Wear protective clothing.</p>
+        </div>
+        <div class="box">
+            <i class="fas fa-globe-asia"></i>
+            <h3>around the world</h3>
+            <p>With around 200 countries and more than 7.8 billion people (plus plants, animals, and other organisms), the world is full of interesting, fun, and fascinating facts. In the land of the Kiwis, for instance, you'll find the highest concentration of pet owners on the planet.</p>
+        </div>
+        <div class="box">
+            <i class="fas fa-plane"></i>
+            <h3>fastest travel</h3>
+            <p>Nothing can travel faster than 300,000 kilometers per second (186,000 miles per second). Only massless particles, including photons, which make up light, can travel at that speed.</p>
+        </div>
+        <div class="box">
+            <i class="fas fa-hiking"></i>
+            <h3>adventures</h3>
+            <p>The tendency to seek out unusual challenges or place oneself far outside the space of what an average person would consider normal or safe.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- services section ends -->
+
+<!-- gallery section starts -->
+
+<section class="gallery" id="gallery">
+
+    <h1 class="heading">
+        <span>g</span>
+        <span>a</span>
+        <span>l</span>
+        <span>l</span>
+        <span>e</span>
+        <span>r</span>
+        <span>y</span>
+    </h1>
+
+    <div class="box-container">
+
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image8.jpg" alt="">
+            <div class="content">
+                <h3>amazing places</h3>
+                <p>There are so many amazing places around the globe to see, we couldn't possibly include them all in just one list.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image9.jpg" alt="">
+            <div class="content">
+                <h3>amazing places</h3>
+                <p>There are so many amazing places around the globe to see, we couldn't possibly include them all in just one list.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image10.jpg" alt="">
+            <div class="content">
+                <h3>amazing places</h3>
+                <p>There are so many amazing places around the globe to see, we couldn't possibly include them all in just one list.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image11.jpg" alt="">
+            <div class="content">
+                <h3>amazing places</h3>
+                <p>There are so many amazing places around the globe to see, we couldn't possibly include them all in just one list.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image12.jpg" alt="">
+            <div class="content">
+                <h3>amazing places</h3>
+                <p>There are so many amazing places around the globe to see, we couldn't possibly include them all in just one list.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image13.jpg" alt="">
+            <div class="content">
+                <h3>amazing places</h3>
+                <p>There are so many amazing places around the globe to see, we couldn't possibly include them all in just one list.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image14.jpg" alt="">
+            <div class="content">
+                <h3>amazing places</h3>
+                <p>There are so many amazing places around the globe to see, we couldn't possibly include them all in just one list.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image15.jpg" alt="">
+            <div class="content">
+                <h3>amazing places</h3>
+                <p>There are so many amazing places around the globe to see, we couldn't possibly include them all in just one list.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+        <div class="box">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image16.jpg" alt="">
+            <div class="content">
+                <h3>amazing places</h3>
+                <p>There are so many amazing places around the globe to see, we couldn't possibly include them all in just one list.</p>
+                <a href="#" class="btn">see more</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- gallery section ends -->
+
+<!-- review section starts -->
+
+<section class="review" id="review">
+
+    <h1 class="heading">
+        <span>r</span>
+        <span>e</span>
+        <span>v</span>
+        <span>i</span>
+        <span>e</span>
+        <span>w</span>
+    </h1>
+
+    <div class="swiper mySwiper review-slider">
+
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image17.jpg" alt="">
+                    <h3>krunal tailor</h3>
+                    <p>Excellent. Our booking was easy, the pre-information packet was timely and thorough. 
+                        Interim questions were handled promptly and thoroughly.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image18.jpg" alt="">
+                    <h3>john lee</h3>
+                    <p>Excellent. Our booking was easy, the pre-information packet was timely and thorough. 
+                        Interim questions were handled promptly and thoroughly.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image19.jpg" alt="">
+                    <h3>lisa brown</h3>
+                    <p>Excellent. Our booking was easy, the pre-information packet was timely and thorough. 
+                        Interim questions were handled promptly and thoroughly.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="box">
+                    <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image20.jpg" alt="">
+                    <h3>angela taylor</h3>
+                    <p>Excellent. Our booking was easy, the pre-information packet was timely and thorough. 
+                        Interim questions were handled promptly and thoroughly.</p>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- review section ends -->
+
+<!-- contact section starts -->
+
+<section class="contact">
+
+    <h1 class="heading">
+        <span>c</span>
+        <span>o</span>
+        <span>n</span>
+        <span>t</span>
+        <span>a</span>
+        <span>c</span>
+        <span>t</span>
+    </h1>
+
+    <div class="row">
+
+        <div class="image">
+            <img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image21.jpg" alt="">
+        </div>
+
+        <form action="">
+            <div class="inputBox">
+                <input type="text" placeholder="name">
+                <input type="email" placeholder="email">
+            </div>
+            <div class="inputBox">
+                <input type="text" placeholder="number">
+                <input type="text" placeholder="subject">
+            </div>
+            <textarea placeholder="message" name="" id="" cols="30" rows="10"></textarea>
+            <input type="submit" class="btn" value="send message">
+        </form>
+
+    </div>
+
+</section>
+
+<!-- contact section ends -->
+
+<!-- brand section -->
+
+<section class="brand-container">
+
+	<div class="swiper-container brand-slider">
+		<div class="swiper-wrapper">
+				<div class="swiper-slide"><img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image22.jpg" alt="" height="70%" width="70%"></div>
+				<div class="swiper-slide"><img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image23.jpg" alt="" height="70%" width="70%"></div>
+				<div class="swiper-slide"><img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image24.jpg" alt="" height="70%" width="70%"></div>
+				<div class="swiper-slide"><img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image25.jpg" alt="" height="70%" width="70%"></div>				
+				<div class="swiper-slide"><img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image26.jpg" alt="" height="70%" width="70%"></div>
+				<div class="swiper-slide"><img src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\Image\image27.jpg" alt="" height="70%" width="70%"></div>
+		<div>
+	</div>
+</section>
+
+<!-- footer section -->
+
+<section class="footer">
+
+	<div class="box-container">
+	
+		<div class="box">
+			<h3>about us</h3>
+			<p>FOCUS TOURS AND TRAVELS PVT. LTD. Our mission is to be the leading and 
+			most trustworthy travel management company that sets the standard for 
+			professionalism.</p>
+		</div>
+		<div class="box">
+			<h3>branch locations</h3>
+			<a href="#">india</a>
+			<a href="#">USA</a>
+			<a href="#">japan</a>
+			<a href="#">france</a>
+		</div>
+		<div class="box">
+			<h3>quick links</h3>
+			<a href="#">home</a>
+			<a href="#">book</a>
+			<a href="#">packages</a>
+			<a href="#">services</a>
+			<a href="#">gallery</a>
+			<a href="#">review</a>
+			<a href="#">contact</a>
+		</div>
+		<div class="box">
+			<h3>follow us</h3>
+			<a href="#">facebook</a>
+			<a href="#">instagram</a>
+			<a href="#">twitter</a>
+			<a href="#">linkedin</a>
+		</div>
+	
+	</div>
+	
+	<h1 class="credit">created by <span>mr. krunal d tailor </span> | all rights reserved | </h1>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<!-- custom js file link -->
+ <script src="C:\Users\KRUNAL TAILOR\Desktop\IT\Tour And Travel Website\JavaScript\Script.js"></script>
+
+</body>
+</html>
